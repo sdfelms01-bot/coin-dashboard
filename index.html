@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finans| Profesyonel Takip</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Finans<span>Takip</span></h1>
+            <p id="last-update">Veriler yükleniyor...</p>
+        </header>
+
+        <main class="dashboard-grid">
+            <article class="card" id="card-btc">
+                <div class="card-header">
+                    <img src="https://assets.coingecko.com/coins/images/1/small/bitcoin.png" alt="BTC">
+                    <h3>Bitcoin</h3>
+                </div>
+                <div class="price" id="btc-price">$0.00</div>
+                <div class="change" id="btc-change">%0.00</div>
+                <canvas id="chart-btc" class="mini-chart"></canvas>
+            </article>
+
+            <article class="card" id="card-usd">
+                <div class="card-header">
+                    <span class="symbol-icon">🇺🇸</span>
+                    <h3>Dolar</h3>
+                </div>
+                <div class="price" id="usd-price">0.00 TL</div>
+                <div class="change">USD / TRY</div>
+                <canvas id="chart-usd" class="mini-chart"></canvas>
+            </article>
+
+            <article class="card" id="card-eur">
+                <div class="card-header">
+                    <span class="symbol-icon">🇪🇺</span>
+                    <h3>Euro</h3>
+                </div>
+                <div class="price" id="eur-price">0.00 TL</div>
+                <div class="change">EUR / TRY</div>
+                <canvas id="chart-eur" class="mini-chart"></canvas>
+            </article>
+
+            <article class="card gold-card" id="card-gold">
+                <div class="card-header">
+                    <span class="symbol-icon">💰</span>
+                    <h3>Gram Altın</h3>
+                </div>
+                <div class="price" id="gold-price">0.00 TL</div>
+                <div class="change" id="ons-price">Ons: $0.00</div>
+                <canvas id="chart-gold" class="mini-chart"></canvas>
+            </article>
+        </main>
+
+        <section class="market-section">
+            <h2>Piyasa Detayları</h2>
+            <div class="table-container">
+                <table class="market-table">
+                    <thead>
+                        <tr>
+                            <th>Varlık</th>
+                            <th>Fiyat</th>
+                            <th>24s Değişim</th>
+                            <th>Piyasa Değeri</th>
+                        </tr>
+                    </thead>
+                    <tbody id="market-body"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <footer>
+            <p>Finans Takip Projesi &copy; 2026</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
